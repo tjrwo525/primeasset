@@ -81,7 +81,7 @@ if (blogList.includes('"@type": "ItemList"')) {
 
 if (blogList.includes('seo-blog-index')) {
   blogList = blogList.replace(
-    /      <!-- 크롤러용 정적 링크[\s\S]*?      <\/nav>\n/,
+    /      <!-- 크롤러용 정적 링크[\s\S]*?      <\/nav>\r?\n/,
     `${seoNav}\n`
   );
 } else {

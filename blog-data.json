@@ -1,6 +1,28 @@
 {
   "blogs": [
     {
+      "id": 37,
+      "link": "blog-post-37",
+      "title": "11월 16일, 관악 원룸은 수도계량기부터 — 동파 대책과 빌라에서 할 일",
+      "category": "부동산 정보",
+      "date": "2026년 11월 16일",
+      "image": "assets/images/2026-november-gwanak-water-meter-villa.jpg",
+      "imageWebp": "assets/images/2026-november-gwanak-water-meter-villa.webp",
+      "excerpt": "2026년 11월 16일 기준. 서울시 수도계량기 동파 대책은 어제 시작됐습니다. 관악구·낙성대·봉천·신림 빌라 원룸은 골목 계량기함을 마른 천으로 채우고, 얼면 남부수도사업소에 신고하세요.",
+      "content": "2026년 11월 16일 기준. 서울시 수도계량기 동파 대책은 어제 시작됐습니다. 관악구·낙성대·봉천·신림 빌라 원룸은 골목 계량기함을 마른 천으로 채우고, 얼면 남부수도사업소에 신고하세요."
+    },
+    {
+      "id": 36,
+      "link": "blog-post-36",
+      "title": "11월 9일 입주라면 이번 주에 끝낼 일 — 관악구·낙성대 전입신고·확정일자·가스 명의",
+      "category": "부동산 정보",
+      "date": "2026년 11월 9일",
+      "image": "assets/images/2026-november-gwanak-movein-keys.jpg",
+      "imageWebp": "assets/images/2026-november-gwanak-movein-keys.webp",
+      "excerpt": "2026년 11월 9일 기준. 관악구·낙성대·봉천·신림 원룸에 입주하면 전입신고·확정일자·서울도시가스 명의를 같은 주에 끝내세요. 1월 15일 만기 통지 마감은 11월 15일입니다.",
+      "content": "2026년 11월 9일 기준. 관악구·낙성대·봉천·신림 원룸에 입주하면 전입신고·확정일자·서울도시가스 명의를 같은 주에 끝내세요. 1월 15일 만기 통지 마감은 11월 15일입니다."
+    },
+    {
       "id": 35,
       "link": "blog-post-35",
       "title": "11월 1일 낙성대 원룸, 겨울 전에 볼 것 — 관악구 난방비·골목·1월 만기",
