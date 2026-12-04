@@ -4,7 +4,7 @@
 
 - 주제: 12월 5일 기준. 2027년 설 연휴(2월 6~9일) 만기 통지, 서울대 종강(12월 14일)·겨울방학(12월 22일), 관악·봉천 원룸 실거래 중앙값.
 - 사진 2장: 겨울 저녁 원룸 책상의 통지 달력·열쇠·책가방(대표), 방학에 맡기는 열쇠와 2월에 돌려주는 열쇠(본문). 실제 매물 사진이 아님.
-- 배포: 글은 master `ce1574f`에 공개됨. 사진은 글 내용에 맞게 다시 교체. https://primeasset-realestate.co.kr/blog-post-38
+- 배포: 사진 교체 `0b58cf3`을 master에 올림. 라이브 확인 — 대표 사진은 통지 달력·열쇠·책가방, 본문 사진은 방학 열쇠와 2월 이사 열쇠. 고양이·강아지 사진은 없음. https://primeasset-realestate.co.kr/blog-post-38
 
 갱신: 2026-11-05 · 작업 브랜치 `wip` → **11/5 master 병합·배포 완료**(9907a15, 라이브 확인) · 배포는 master push → Netlify Git 연동
 이 파일과 `docs/`는 배포 때 지워진다(`netlify.toml` → `scripts/strip-internal.mjs`). 예전 메모는 `WORK-STATUS.md`(8/3 기준, 배포 방법은 지금과 다름).
