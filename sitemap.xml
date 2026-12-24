@@ -4,7 +4,7 @@
   <!-- 메인 페이지 -->
   <url>
     <loc>https://primeasset-realestate.co.kr/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
   <!-- 블로그 목록 페이지 -->
   <url>
     <loc>https://primeasset-realestate.co.kr/blog-list</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,6 +26,13 @@
   </url>
 
   <!-- 블로그 포스트 - 최신순 -->
+  <url>
+    <loc>https://primeasset-realestate.co.kr/blog-post-39</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <url>
     <loc>https://primeasset-realestate.co.kr/blog-post-38</loc>
     <lastmod>2026-12-05</lastmod>
